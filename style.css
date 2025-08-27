@@ -1,0 +1,119 @@
+/* ===== Global Reset & Font ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playwrite HU", sans-serif;
+}
+
+/* ===== Background Image ===== */
+.pic1 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    opacity: 0.65;
+    filter: blur(2px);
+}
+
+/* ===== Container ===== */
+.container {
+    max-width: 80%;
+    background: rgba(255, 255, 255, 0.66);
+    padding: 40px;
+    margin: 50px auto;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== Headings ===== */
+.container h1 {
+    text-align: center;
+    font-family: "Oswald", sans-serif;
+    font-weight: 500;
+    color: #6a0dad;
+    margin-bottom: 10px;
+}
+
+.container p {
+    text-align: center;
+    color: #4b4b4b;
+    margin-bottom: 20px;
+}
+
+/* ===== Form Layout ===== */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===== Label ===== */
+label {
+    font-weight: 600;
+    color: #6a0dad;
+    margin-bottom: 5px;
+}
+
+/* ===== Input, Select, Textarea ===== */
+input,
+select,
+textarea {
+    border: 2px solid #6a0dad;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+    padding: 10px;
+    margin-bottom: 15px;
+    background: rgba(255, 255, 255, 0.95);
+    transition: all 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #9b30ff;
+    box-shadow: 0 0 8px rgba(155, 48, 255, 0.5);
+}
+
+/* ===== Phone number ===== */
+.phone-wrapper {
+    display: flex;
+    width: 100%;
+}
+
+.phone-wrapper select {
+    padding: 10px;
+    font-size: 15px;
+    border: 2px solid #6a0dad;
+    border-radius: 8px 0 0 8px;
+    background: #fff;
+}
+
+.phone-wrapper input {
+    flex: 1;
+    padding: 10px;
+    font-size: 15px;
+    border: 2px solid #6a0dad;
+    border-left: none;
+    border-radius: 0 8px 8px 0;
+}
+
+/* ===== Button ===== */
+.btn {
+    color: #fff;
+    background: linear-gradient(45deg, #6a0dad, #9b30ff);
+    padding: 10px 15px;
+    font-size: 15px;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: linear-gradient(45deg, #9b30ff, #6a0dad);
+    transform: scale(1.05);
+}
